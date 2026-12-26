@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhyme Finder Simulator 🎵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 185</span>
+            <h1>🎵 RHYME FINDER SIMULATOR</h1>
+            <p>Cari kata-kata dalam daftar yang memiliki rima atau akhiran huruf yang sama!</p>
+        </header>
+
+        <!-- Form Pencarian & Pengaturan Akhiran -->
+        <div class="search-section">
+            <div class="input-group">
+                <label for="input-keyword">Kata Kunci / Akhiran:</label>
+                <div class="input-with-btn">
+                    <input type="text" id="input-keyword" placeholder="Contoh: ng, an, as..." value="an">
+                    <button type="button" id="btn-search" class="btn-search">🔍 Cari</button>
+                </div>
+            </div>
+
+            <div class="filter-row">
+                <label>Pilih Panjang Akhiran:</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="suffix-length" value="2" checked> 2 Huruf
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="suffix-length" value="3"> 3 Huruf
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Daftar Hasil Kata Berima -->
+        <div class="results-container">
+            <h3>Daftar Kata Berima Ditemukan:</h3>
+            <div class="results-grid" id="results-grid">
+                <!-- Item dirender dinamis via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
